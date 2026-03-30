@@ -1,0 +1,9 @@
+Employee Information:
+Name: Alice Johnson
+Department: Engineering
+Years of Service: 5
+Performance Rating: Excellent
+Skills: Python, Machine Learning, Cloud Architecture
+Current Project: AI Platform Redesign
+Salary: $150,000
+Location: San Francisco, CA

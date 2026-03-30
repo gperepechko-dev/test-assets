@@ -1,0 +1,13 @@
+product,region,revenue,units_sold
+Product A,North,245000,1200
+Product A,South,189000,950
+Product A,East,312000,1500
+Product A,West,278000,1350
+Product B,North,198000,800
+Product B,South,156000,650
+Product B,East,234000,950
+Product B,West,201000,850
+Product C,North,167000,700
+Product C,South,134000,550
+Product C,East,198000,800
+Product C,West,176000,725
